@@ -18,7 +18,8 @@ reject_dot_src_dirs = true
 src_dirs = ["tera.templates"]
 
 [processor.checker.zspell]
-src_dirs = ["syllabi", "out/processor.generator.generic", "blurbs"]
+src_dirs = ["syllabi", "out/processor.generator.generic", "blurbs", "doc"]
+src_files = ["CLAUDE.md", "README.md"]
 
 # ─── python ──────────────────────────────────────────────────────────────────
 
